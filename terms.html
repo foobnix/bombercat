@@ -20,11 +20,13 @@ p,ul{margin:8px 0}li{margin:4px 0}
 section+section{margin-top:52px;padding-top:30px;border-top:3px solid #f3d9ae}
 .date{color:#6b5262}
 main a{color:#b3261c}
+header button{min-width:48px;min-height:40px;border-radius:10px;border:1px solid #6b5262;background:none;color:inherit;font:inherit;cursor:pointer}
+.one[lang=uk] section[lang=en],.one[lang=en] section[lang=uk]{display:none}.one section+section{margin:0;padding:0;border:0}
 :focus-visible{outline:3px solid #ffc93c;outline-offset:3px}
 </style>
 </head>
 <body>
-<header><a href="index.html">Super Bomber Cat</a><a href="terms.html">Умови</a><a href="privacy.html">Приватність</a><a href="mailto:librera.reader@gmail.com">Контакт</a></header>
+<header><a href="index.html">Super Bomber Cat</a><a href="terms.html">Умови</a><a href="privacy.html">Приватність</a><a href="mailto:librera.reader@gmail.com">Контакт</a><button type="button" id="lang" hidden></button></header>
 <main><section lang="uk">
 <h1>Умови користування</h1>
 <p class="date">Діють з 24 грудня 2026 року</p>
@@ -60,5 +62,25 @@ main a{color:#b3261c}
 <p>Ivan Ivanenko, <a href="mailto:librera.reader@gmail.com">librera.reader@gmail.com</a></p>
 </section>
 </main>
+<script>
+// The same choice of language as on the main page. Without a script both texts stay on the page
+{
+  const root = document.documentElement, button = document.getElementById('lang'), links = document.querySelectorAll('header a')
+  let lang
+  try { lang = JSON.parse(localStorage.getItem('sbc-site')) } catch { }
+  lang ||= navigator.languages.some(l => /^uk\b/i.test(l)) ? 'uk' : 'en'
+  const show = () => {
+    const uk = lang === 'uk'
+    root.lang = lang; root.className = 'one'
+    document.title = (uk ? 'Умови користування' : 'Terms of use') + ' · Super Bomber Cat'
+    ;(uk ? ['Умови', 'Приватність', 'Контакт'] : ['Terms', 'Privacy', 'Contact']).forEach((s, i) => { links[i + 1].textContent = s })
+    button.textContent = uk ? 'EN' : 'UA'; button.lang = uk ? 'en' : 'uk'
+    button.setAttribute('aria-label', uk ? 'Switch to English' : 'Перейти на українську')
+  }
+  button.hidden = false
+  button.onclick = () => { lang = lang === 'uk' ? 'en' : 'uk'; try { localStorage.setItem('sbc-site', JSON.stringify(lang)) } catch { } show() }
+  show()
+}
+</script>
 </body>
 </html>

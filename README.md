@@ -4,7 +4,9 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 
 ### ▶ [Play at superbombercat.com](https://superbombercat.com/)
 
-[![Oscar's plane over the dunes at sunset, with the Cheese Tank below](screenshots/dunes.jpg)](https://superbombercat.com/)
+[![Opening scene: mice steal Malvina and Oscar flies to save her](intro.webp)](https://superbombercat.com/intro.mp4)
+
+[Watch the opening scene with sound](https://superbombercat.com/intro.mp4), 20 seconds.
 
 ## About the game
 
@@ -27,6 +29,7 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | | |
 |---|---|
 | ![Field level with sunflowers and a barn](screenshots/field.jpg) | ![Flight through a mountain tunnel](screenshots/tunnel.jpg) |
+| ![The Cheese Tank in the dunes at sunset](screenshots/dunes.jpg) | ![Night forest with searchlights](screenshots/forest.jpg) |
 | ![Garage with upgrades](screenshots/garage.jpg) | ![The mechanical rat in the dungeon](screenshots/boss.jpg) |
 
 ## Controls

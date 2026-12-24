@@ -1,29 +1,33 @@
 # Super Bomber Cat: Save the Kitty
 
-A cat, a red biplane and a lot of bombs. Free arcade game that runs in the browser, with nothing to install.
+Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old red plane and flies to bring her back. A free arcade game that runs in the browser, with nothing to install.
 
 ### ▶ [Play at superbombercat.com](https://superbombercat.com/)
 
-[![Super Bomber Cat: the cat's plane fires a rocket over the desert at sunset](screenshots/sunset.jpg)](https://superbombercat.com/)
+[![Oscar's plane over the dunes at sunset, with the Cheese Tank below](screenshots/dunes.jpg)](https://superbombercat.com/)
 
 ## About the game
 
-Fly over the dunes and destroy every tank, rocket launcher and truck to clear the sector. The dashed line shows where your bomb will land. Enemy planes and helicopters try to stop you, and shooting them down gives bonus coins.
-
+- **Story:** an animated opening, scenes between the chapters and a happy ending
+- **20 levels in five places:** dunes, field, forest, cliffs and a dungeon
+- **Different goals:** clear the area, stop a cheese convoy, protect Lucky's car, fly through a tunnel
+- **Five bosses:** from the Cheese Tank to a giant mechanical rat
+- **Garage:** spend coins on health, blast, a machine gun and a bomb bay, and take rockets, flares and repair kits on the flight
 - **Weapons:** three types of bombs, a machine gun, rockets, and flares against enemy missiles
-- **Upgrades:** spend coins on armour, blast and ammo between sorties
-- **Supply crates:** catch them in the air for repairs and ammo
-- **Locations:** desert, sunset and snow
-- **Enemy crews:** animals too
 - **Controls:** mouse, keyboard, touch screen or gamepad
-- **Languages:** English and Ukrainian
+- **Languages:** the game is in English and Ukrainian, the website is in Ukrainian
+
+## Play on a phone
+
+- **Android:** download [super-bomber-cat.apk](https://superbombercat.com/super-bomber-cat.apk). It is a test build, not from Google Play, so the phone asks to allow the installation.
+- **iPhone and iPad:** open [the game page](https://superbombercat.com/play.html) in Safari, then Share, then Add to Home Screen.
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![Dogfight over the desert](screenshots/desert.jpg) | ![Explosions at sunset](screenshots/explosion.jpg) |
-| ![Snowy level](screenshots/snow.jpg) | ![Main menu](screenshots/menu.jpg) |
+| ![Field level with sunflowers and a barn](screenshots/field.jpg) | ![Flight through a mountain tunnel](screenshots/tunnel.jpg) |
+| ![Garage with upgrades](screenshots/garage.jpg) | ![The mechanical rat in the dungeon](screenshots/boss.jpg) |
 
 ## Controls
 
@@ -34,6 +38,7 @@ Fly over the dunes and destroy every tank, rocket launcher and truck to clear th
 | Machine gun | Right button | Z or J | X, RT |
 | Rocket | Middle button | X | B, RB |
 | Flare | | C | Y, LT |
+| Repair kit | | V | Right stick button |
 | Bomb type | | 1, 2, 3 | LB |
 | Pause | | P or Esc | Start |
 
@@ -41,4 +46,4 @@ On a touch screen, drag the left side to steer and use the on-screen buttons.
 
 ## About this repository
 
-This is the ready web build of the game, made with [Defold](https://defold.com/) and published with GitHub Pages.
+This is the ready website, published with GitHub Pages. `index.html` is the site with a 3D gallery of the characters, `play.html` is the whole game in one file. The game is made with [Defold](https://defold.com/).

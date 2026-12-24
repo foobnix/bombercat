@@ -1,5 +1,5 @@
 [project]
-title = Cat Bomber
+title = Super Bomber Cat: Save the Kitty
 version = 1.0.1
 publisher = 
 developer = 
@@ -9,7 +9,7 @@ minimum_log_level = 1
 compress_archive = 1
 dependencies_metadata = 0
 bundle_resources = /bundle_resources
-title_as_file_name = CatBomber
+title_as_file_name = SuperBomberCatSavetheKitty
 
 [display]
 width = 1100

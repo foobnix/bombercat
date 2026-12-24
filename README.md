@@ -1,10 +1,10 @@
-# Cat Bomber
+# Super Bomber Cat: Save the Kitty
 
 A cat, a red biplane and a lot of bombs. Free arcade game that runs in the browser, with nothing to install.
 
 ### ▶ [Play at superbombercat.com](https://superbombercat.com/)
 
-[![Cat Bomber: the cat's plane fires a rocket over the desert at sunset](screenshots/sunset.jpg)](https://superbombercat.com/)
+[![Super Bomber Cat: the cat's plane fires a rocket over the desert at sunset](screenshots/sunset.jpg)](https://superbombercat.com/)
 
 ## About the game
 

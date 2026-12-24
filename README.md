@@ -15,7 +15,7 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 - **Different goals:** destroy the guarded targets with flags, stop a cheese convoy, protect Lucky's car, fly through a tunnel
 - **Five bosses:** from the Cheese Tank to a giant mechanical rat
 - **Garage:** spend coins on health, blast, the machine gun, a bomb bay and two sights, and take rockets, flares and repair kits on the flight
-- **Weapons:** three types of bombs, a machine gun, rockets, and flares against enemy missiles
+- **Weapons:** bombs, a machine gun, rockets, and flares against enemy missiles
 - **Controls:** mouse, keyboard, touch screen or gamepad
 - **Languages:** the game and the website are in English and Ukrainian
 
@@ -42,7 +42,6 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | Rocket | Middle button | X | B, RB |
 | Flare | | C | Y, LT |
 | Repair kit | | V | Right stick button |
-| Bomb type | | 1, 2, 3 | LB |
 | Pause | | P or Esc | Start |
 
 On a touch screen, drag the left side to steer and use the on-screen buttons.

@@ -74,8 +74,8 @@ header button{min-width:48px;min-height:40px;border-radius:10px;border:1px solid
     root.lang = lang; root.className = 'one'
     document.title = (uk ? 'Умови користування' : 'Terms of use') + ' · Super Bomber Cat'
     ;(uk ? ['Умови', 'Приватність', 'Контакт'] : ['Terms', 'Privacy', 'Contact']).forEach((s, i) => { links[i + 1].textContent = s })
-    button.textContent = uk ? 'EN' : 'UA'; button.lang = uk ? 'en' : 'uk'
-    button.setAttribute('aria-label', uk ? 'Switch to English' : 'Перейти на українську')
+    button.textContent = uk ? 'UA' : 'EN'; button.lang = lang
+    button.setAttribute('aria-label', uk ? 'UA, змінити мову' : 'EN, change the language')
   }
   button.hidden = false
   button.onclick = () => { lang = lang === 'uk' ? 'en' : 'uk'; try { localStorage.setItem('sbc-site', JSON.stringify(lang)) } catch { } show() }

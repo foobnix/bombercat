@@ -12,12 +12,12 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 
 - **Story:** an animated opening, scenes between the chapters and a happy ending
 - **20 levels in five places:** dunes, field, forest, cliffs and a dungeon
-- **Different goals:** clear the area, stop a cheese convoy, protect Lucky's car, fly through a tunnel
+- **Different goals:** destroy the guarded targets with flags, stop a cheese convoy, protect Lucky's car, fly through a tunnel
 - **Five bosses:** from the Cheese Tank to a giant mechanical rat
-- **Garage:** spend coins on health, blast, a machine gun and a bomb bay, and take rockets, flares and repair kits on the flight
+- **Garage:** spend coins on health, blast, the machine gun, a bomb bay and two sights, and take rockets, flares and repair kits on the flight
 - **Weapons:** three types of bombs, a machine gun, rockets, and flares against enemy missiles
 - **Controls:** mouse, keyboard, touch screen or gamepad
-- **Languages:** the game is in English and Ukrainian, the website is in Ukrainian
+- **Languages:** the game and the website are in English and Ukrainian
 
 ## Play on a phone
 

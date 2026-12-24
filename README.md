@@ -44,7 +44,7 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | Repair kit | | V | Right stick button |
 | Pause | | P or Esc | Start |
 
-On a touch screen, drag the left side to steer and use the on-screen buttons. The eye at the top hides the circles and shows them again.
+On a touch screen, drag the left side to steer and use the on-screen buttons. The eye at the top hides the circles and shows them again. Lucky's head opens the settings: sound and circles.
 
 ## About this repository
 

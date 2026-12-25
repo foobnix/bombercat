@@ -14,8 +14,8 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 - **20 levels in five places:** dunes, field, forest, cliffs and a dungeon
 - **Different goals:** destroy the guarded targets with flags, stop a cheese convoy, fly through a tunnel
 - **Five bosses:** from the Cheese Tank to a giant mechanical rat
-- **Garage:** spend coins on health, blast, the machine gun, a bomb bay and two sights, and take rockets, flares and repair kits on the flight
-- **Weapons:** bombs, a machine gun, rockets, and flares against enemy missiles
+- **Garage:** spend coins on health, blast, the machine gun, a bomb bay and two sights, and take rockets and repair kits on the flight
+- **Weapons:** bombs, a machine gun that also shoots down enemy missiles, and rockets
 - **Controls:** mouse, keyboard, touch screen or gamepad
 - **Languages:** the game and the website are in English and Ukrainian
 
@@ -40,11 +40,10 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | Bomb | Left button | Space | A |
 | Machine gun | Right button | Z or J | X, RT |
 | Rocket | Middle button | X | B, RB |
-| Flare | | C | Y, LT |
 | Repair kit | | V | Right stick button |
 | Pause | | P or Esc | Start |
 
-On a touch screen, drag the left side to steer and use the on-screen buttons. Tap Lucky's head for the settings: sound on or off, circles shown or hidden.
+On a touch screen, drag the left side to steer and use the on-screen buttons. Tap Lucky's head for the settings: sound, circles for fingers, the line of the level at the top (where you are, the targets and the finish), and the address for support.
 
 ## About this repository
 

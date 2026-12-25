@@ -103,6 +103,7 @@ function load() {
   window.gtag = function () { dataLayer.push(arguments) }
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' })
   gtag('js', new Date())
+  gtag('set', 'user_properties', player)
   // The address without the number of the release, or every release would be a page of its own
   const q = new URLSearchParams(location.search)
   if (q.has('v')) { q.delete('v'); history.replaceState(history.state, '', location.pathname + (String(q) && '?' + q) + location.hash) }
@@ -117,6 +118,13 @@ window.stats = (name, values = {}) => {
   load()
   if (live) gtag('event', name, values)
   else (window.statsLog = window.statsLog || []).push([name, values])
+}
+
+// Something about the player that stays the same between events. It waits here until the visitor agrees
+const player = {}
+window.statsPlayer = (k, v) => {
+  player[k] = v
+  if (live && ready && window.gtag) gtag('set', 'user_properties', player)
 }
 
 function choose(yes) {

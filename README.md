@@ -15,8 +15,10 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 - **Missions:** six flights apart from the levels, in any order: stop a long convoy before it reaches a cave, race through a cheese cave, fight a flying carrier and one at sea, bomb the burrow of the rats, pop balloons against the clock
 - **Different goals:** destroy the guarded targets with flags, stop a cheese convoy, fly through a tunnel
 - **Five bosses:** from the Cheese Tank to a giant mechanical rat
-- **Garage:** spend coins on health, blast, the machine gun, a bomb bay and two sights, and take rockets and repair kits on the flight
+- **Hearts:** Oscar starts with five and can buy five more. A bullet takes a quarter of a heart, a missile or a big cheese ball a half, a collision a whole one. Lost hearts stay lost on the next flight: restore them in the garage, or catch the white first aid crate in flight, it gives two back
+- **Garage:** spend coins on hearts, stronger bombs, the machine gun, a bay that drops bombs faster, stronger rockets, homing rockets one by one and two sights
 - **Weapons:** bombs, a machine gun that also shoots down enemy missiles, and rockets
+- **Music:** every level and mission has its own tune, and the bosses are fast and nervous
 - **Controls:** mouse, keyboard, touch screen or gamepad
 - **Languages:** the game and the website are in English and Ukrainian
 
@@ -41,10 +43,9 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | Bomb | Left button | Space | A |
 | Machine gun | Right button | Z or J | X, RT |
 | Rocket | Middle button | X | B, RB |
-| Repair kit | | V | Right stick button |
 | Pause | | P or Esc | Start |
 
-On a touch screen, drag the left side to steer and use the on-screen buttons. Tap Lucky's head for the settings: sound, circles for fingers, the line of the level at the top (where you are, the targets and the finish), and the address for support.
+On a touch screen, drag the left side to steer and use the on-screen buttons. Tap Lucky's head to stop the game and open the settings: start again, go to the garage, sound, circles for fingers, the line of the level at the top (where you are, the targets and the finish), and the address for support.
 
 ## About this repository
 

@@ -22,6 +22,7 @@ section+section{margin-top:52px;padding-top:30px;border-top:3px solid #f3d9ae}
 main a{color:#b3261c}
 header button{min-width:48px;min-height:40px;border-radius:10px;border:1px solid #6b5262;background:none;color:inherit;font:inherit;cursor:pointer}
 .one[lang=uk] section[lang=en],.one[lang=en] section[lang=uk]{display:none}.one section+section{margin:0;padding:0;border:0}
+.stats-choice button{min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#2b1a2e;color:#fff3dc;font:inherit;cursor:pointer;margin-left:6px}
 :focus-visible{outline:3px solid #ffc93c;outline-offset:3px}
 </style>
 </head>
@@ -80,6 +81,91 @@ header button{min-width:48px;min-height:40px;border-radius:10px;border:1px solid
   button.hidden = false
   button.onclick = () => { lang = lang === 'uk' ? 'en' : 'uk'; try { localStorage.setItem('sbc-site', JSON.stringify(lang)) } catch { } show() }
   show()
+}
+</script>
+<script>// Statistics of visits, Google Analytics. Nothing is loaded from Google and no cookie is set before the visitor agrees.
+// The same file is in all pages and in the game, which calls stats() from game/stats.lua.
+// Only superbombercat.com is counted. On other addresses events go to window.statsLog, to look at them while working
+{
+const ID = 'G-71E7CX1667', KEY = 'sbc-stats'
+const live = /^(www\.)?superbombercat\.com$/.test(location.hostname), web = /^http/.test(location.protocol)
+const answer = () => { try { return localStorage.getItem(KEY) } catch { return 'no' } }
+const uk = () => (/^#(?:mission-\d-)?(uk|en)$/.exec(location.hash)?.[1] || document.documentElement.lang) === 'uk'
+const look = location.hash.startsWith('#look') || location.hash.startsWith('#play-')
+let ready = false, box
+
+function load() {
+  if (ready) return
+  ready = true
+  window['ga-disable-' + ID] = false
+  if (!live || window.gtag) return
+  window.dataLayer = window.dataLayer || []
+  window.gtag = function () { dataLayer.push(arguments) }
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' })
+  gtag('js', new Date())
+  // The address without the number of the release, or every release would be a page of its own
+  const q = new URLSearchParams(location.search)
+  if (q.has('v')) { q.delete('v'); history.replaceState(history.state, '', location.pathname + (String(q) && '?' + q) + location.hash) }
+  gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false })
+  document.head.append(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=' + ID }))
+}
+
+window.stats = (name, values = {}) => {
+  // In flight the question must not lie over the game. It comes back the next time
+  if (name === 'level_start') hide()
+  if (look || !web || answer() !== 'yes') return
+  load()
+  if (live) gtag('event', name, values)
+  else (window.statsLog = window.statsLog || []).push([name, values])
+}
+
+function choose(yes) {
+  try { localStorage.setItem(KEY, yes ? 'yes' : 'no') } catch { }
+  hide(); state()
+  if (yes) return load()
+  ready = false
+  window['ga-disable-' + ID] = true
+  for (const c of document.cookie.split('; ')) if (c.startsWith('_ga')) for (const d of ['', '; domain=.superbombercat.com']) document.cookie = c.split('=')[0] + '=; path=/; max-age=0' + d
+}
+
+function hide() { box?.remove(); box = null }
+function words() {
+  if (!box) return
+  const [text, a, yes, no] = box.querySelectorAll('span,a,button')
+  text.textContent = uk() ? 'Дозволити статистику Google Analytics? Вона покаже, які рівні заважкі.' : 'Allow Google Analytics statistics? They show which levels are too hard.'
+  a.textContent = uk() ? 'Докладніше' : 'Learn more'
+  yes.textContent = uk() ? 'Дозволити' : 'Allow'
+  no.textContent = uk() ? 'Ні, дякую' : 'No, thanks'
+  box.setAttribute('aria-label', uk() ? 'Згода на статистику' : 'Consent to statistics')
+}
+function question() {
+  if (!web || look || box || answer()) return
+  const game = !!document.getElementById('canvas-container')
+  box = document.createElement('div')
+  box.setAttribute('role', 'region')
+  box.style.cssText = 'position:fixed;z-index:8;left:50%;transform:translateX(-50%);' + (game ? 'top:calc(10px + env(safe-area-inset-top));' : 'bottom:14px;') + 'width:max-content;max-width:calc(100vw - 20px);box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:10px 14px;border-radius:14px;background:#fff3dc;color:#2b1a2e;font:15px/1.35 Rubik,system-ui,sans-serif;box-shadow:0 0 0 2px #2b1a2e,0 8px 24px #0006'
+  const button = 'min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#2b1a2e;color:#fff3dc;font:inherit;cursor:pointer'
+  box.innerHTML = `<p style="margin:0;max-width:30em"><span></span> <a href="privacy.html#stats" target="_blank" rel="noopener" style="color:#b3261c;white-space:nowrap"></a></p><div style="display:flex;gap:8px"><button type="button" style="${button}"></button><button type="button" style="${button}"></button></div>`
+  const [yes, no] = box.querySelectorAll('button')
+  const end = v => { choose(v); document.getElementById('canvas')?.focus() }
+  yes.onclick = () => end(true); no.onclick = () => end(false)
+  document.body.append(box)
+  words()
+}
+
+// On the page about privacy the choice can be changed at any time
+function state() {
+  for (const p of document.querySelectorAll('.stats-choice')) {
+    const u = p.closest('[lang]').lang === 'uk', on = answer() === 'yes', b = document.createElement('button')
+    b.type = 'button'; b.onclick = () => choose(!on)
+    b.textContent = on ? (u ? 'Вимкнути' : 'Turn off') : u ? 'Дозволити' : 'Allow'
+    p.replaceChildren((u ? 'Зараз статистика ' : 'Statistics are now ') + (on ? (u ? 'увімкнена. ' : 'on. ') : u ? 'вимкнена. ' : 'off. '), b)
+  }
+}
+
+new MutationObserver(words).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] })
+state()
+if (web && !look && answer() === 'yes') load(); else question()
 }
 </script>
 </body>

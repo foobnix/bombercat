@@ -14,6 +14,7 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 - **20 levels in five places:** dunes, field, forest, cliffs and a dungeon
 - **Missions:** six flights apart from the levels, in any order: stop a long convoy before it reaches a cave, race through a cheese cave, fight a flying carrier and one at sea, bomb the burrow of the rats, pop balloons against the clock
 - **Have fun:** random levels of ten difficulties, against the clock, with a code to fly the same level with a friend. One player, or two on one screen: Oscar and Lucky, each with a keyboard, a mouse or a gamepad
+- **35 achievements:** for bosses, missions, planes shot down, hard random levels alone and with a friend, and more
 - **Different goals:** destroy the guarded targets with flags, stop a cheese convoy, fly through a tunnel
 - **Five bosses:** from the Cheese Tank to a giant mechanical rat
 - **Hearts:** Oscar starts with five and can buy five more. A bullet takes a quarter of a heart, a missile or a big cheese ball a half, a collision a whole one. Lost hearts stay lost on the next flight: restore them in the garage, or catch the white first aid crate in flight, it gives two back

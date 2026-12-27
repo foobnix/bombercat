@@ -22,9 +22,10 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 - **Controls:** mouse, keyboard, touch screen or gamepad
 - **Languages:** the game and the website are in English and Ukrainian
 
-## Play on a phone
+## Other places to play
 
 - **Android:** install it from [Google Play](https://play.google.com/store/apps/details?id=com.superbombercat).
+- **itch.io:** the game is also on [foobnix.itch.io/super-bomber-cat](https://foobnix.itch.io/super-bomber-cat). Steam is planned.
 - **iPhone and iPad:** open [the game page](https://superbombercat.com/play.html) in Safari, then Share, then Add to Home Screen.
 
 ## Screenshots

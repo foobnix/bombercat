@@ -72,8 +72,10 @@ footer{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 22px;font-size:14px;borde
 #poster p{margin:0;max-width:34em;text-align:center;color:var(--ink);background:#fff3dce8;border-radius:12px;padding:8px 16px;font-size:17px;line-height:1.35}
 #poster .main{min-height:64px;padding:0 40px;font-size:24px;border-radius:16px}
 #poster div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-#poster div :is(button,a){display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;min-height:50px;padding:0 24px;border-radius:13px;background:var(--paper);font-family:"Russo One",Rubik,sans-serif;font-size:17px}
+#poster div :is(button,a,.soon){display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;min-height:50px;padding:0 24px;border-radius:13px;background:var(--paper);font-family:"Russo One",Rubik,sans-serif;font-size:17px}
 #poster div :is(button,a):hover{background:#fff}
+/* Not open yet: a mark, not a button */
+#poster div .soon{background:#fff3dc99;cursor:default}
 #site-lang{margin-left:auto;flex:none;min-width:48px;min-height:44px;border-radius:10px;border:1px solid #6b5262;color:var(--paper);font-size:16px}
 #top-play{margin-left:-14px;flex:none;min-height:44px}
 a.main{display:inline-flex;align-items:center;justify-content:center;gap:.3em;text-decoration:none}
@@ -129,13 +131,15 @@ header{flex-wrap:wrap;padding:8px 0 6px}h1{padding-left:16px;font-size:20px;flex
 }
 @media(max-width:560px){.grid,.grid.four{grid-template-columns:minmax(0,1fr)}
 }
+/* A phone: four places to play in two rows, so that Oscar stays in sight */
+@media (max-width:520px) and (orientation:portrait){#poster{gap:8px}#poster p{font-size:16px;padding:6px 12px}#poster .main{min-height:56px}#poster div{display:grid;grid-template-columns:1fr 1fr;gap:7px}#poster div :is(button,a,.soon){justify-content:center;min-height:44px;padding:0 12px;font-size:15px}}
 /* A phone on its side: the name of the game has no room for a text below it */
 @media (max-height:460px) and (orientation:landscape){#poster p{display:none}}
 </style>
 </head>
 <body data-tab="intro">
 <header><h1>Super Bomber Cat <small>2.5.0</small></h1><nav id="tabs" aria-label="Розділи"></nav><button type="button" id="site-lang"></button><button type="button" class="main" id="top-play">Грати</button></header>
-<main id="stage"><div id="frame"><canvas id="view" aria-label="3D-перегляд"></canvas><div id="title"><b>Супер Кіт Бомбардувальник</b><em>Врятуй Кицьку</em></div><div id="sub" aria-live="off"></div><div id="poster"><p>Миші вкрали кицьку Мальвіну. Сідай за штурвал і поверни її!</p><button type="button" class="main" id="go-web">Грати в браузері</button><div><a id="go-android" href="https://play.google.com/store/apps/details?id=com.superbombercat" target="_blank" rel="noopener">Google Play</a><button type="button" id="go-ios">iPhone та iPad</button></div></div></div><p id="wait">Готуємо моделі…</p><div id="way" hidden><button type="button" class="main" id="run">Промотати</button><div id="scale"><div id="marks" aria-hidden="true"></div><input type="range" id="road" step="1" aria-label="Місце на рівні"></div></div></main>
+<main id="stage"><div id="frame"><canvas id="view" aria-label="3D-перегляд"></canvas><div id="title"><b>Супер Кіт Бомбардувальник</b><em>Врятуй Кицьку</em></div><div id="sub" aria-live="off"></div><div id="poster"><p>Миші вкрали кицьку Мальвіну. Сідай за штурвал і поверни її!</p><button type="button" class="main" id="go-web">Грати в браузері</button><div><a id="go-android" href="https://play.google.com/store/apps/details?id=com.superbombercat" target="_blank" rel="noopener">Google Play</a><a id="go-itch" href="https://foobnix.itch.io/super-bomber-cat" target="_blank" rel="noopener">itch.io</a><span class="soon">Steam, скоро</span><button type="button" id="go-ios">iPhone та iPad</button></div></div></div><p id="wait">Готуємо моделі…</p><div id="way" hidden><button type="button" class="main" id="run">Промотати</button><div id="scale"><div id="marks" aria-hidden="true"></div><input type="range" id="road" step="1" aria-label="Місце на рівні"></div></div></main>
 <section id="cards" hidden></section>
 <aside id="info" hidden></aside>
 <div id="strip" hidden></div>
@@ -873,7 +877,7 @@ const EN = {
   'Готуємо моделі…': 'Preparing the models…', 'Дивитися вступ': 'Watch the intro', 'Пауза': 'Pause',
   'Звук увімкнено': 'Sound is on', 'Звук вимкнено': 'Sound is off', 'Субтитри: українські': 'Subtitles: Ukrainian', 'Субтитри: англійські': 'Subtitles: English',
   'Умови': 'Terms', 'Приватність': 'Privacy', 'На сайт': 'Back to the site', 'На весь екран': 'Full screen', 'Гра Супер Кіт Бомбардувальник': 'The game Super Bomber Cat', 'Супер Кіт Бомбардувальник': 'Super Bomber Cat', 'Врятуй Кицьку': 'Save the Kitty',
-  'Закрити': 'Close',
+  'Steam, скоро': 'Steam, soon', 'Закрити': 'Close',
   'Гра для iPhone та iPad': 'The game for iPhone and iPad', 'В App Store гри ще немає, але її можна поставити на екран «Початок». Вона відкривається на весь екран, як звичайний застосунок.': 'The game is not on the App Store yet, but you can put it on your Home Screen. It opens on the full screen, like any other app.',
   'Браузер на цьому пристрої не показує сторінки на весь екран. Але гра з іконки відкривається саме так.': 'The browser on this device does not show pages on the full screen. But the game opens that way from its icon.',
   'Відкрий сторінку гри в Safari.': 'Open the game page in Safari.', 'Натисни «Поділитися», а потім «На екран “Початок”».': 'Tap Share, then Add to Home Screen.', 'Запускай гру з нової іконки.': 'Start the game from its new icon.', 'Відкрити сторінку гри': 'Open the game page',
@@ -997,7 +1001,7 @@ const tabs = () => debug ? [TABS[0], ['levels', 'Debug'], ...TABS.slice(1)] : TA
 let lang = keep.get('site') || (navigator.languages.some(l => /^uk\b/i.test(l)) ? 'uk' : 'en')
 film.lang = keep.get('lang') || lang
 const T = s => lang === 'uk' ? s : EN[s] ?? s
-const PAGE = 'bebdae8fe8'
+const PAGE = 'b636a30820'
 let game = '90ff560eed'
 
 // Asks the server for the newest version. An old page from the browser's memory reloads itself once
@@ -1404,6 +1408,7 @@ async function start() {
   scale.onpointermove = e => { if (scale.hasPointerCapture(e.pointerId)) jump(e) }
   $('play').onclick = () => { if (film.on) filmStop(); else { filmStart(film.t); stats('intro_play') } }
   $('go-android').addEventListener('click', () => stats('google_play'))
+  $('go-itch').addEventListener('click', () => stats('itch'))
   // The game opens on this page, in a frame with its own file
   // level: a level of the page for debugging. mission: a mission with the coins and the plane of the player
   openGame = async (level, mission) => {

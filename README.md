@@ -26,7 +26,7 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 
 - **Android:** install it from [Google Play](https://play.google.com/store/apps/details?id=com.superbombercat).
 - **itch.io:** the game is also on [foobnix.itch.io/super-bomber-cat](https://foobnix.itch.io/super-bomber-cat). Steam is planned.
-- **iPhone and iPad:** open [the game page](https://superbombercat.com/play.html) in Safari, then Share, then Add to Home Screen.
+- **iPhone and iPad:** the App Store is coming soon. For now open [the game page](https://superbombercat.com/play.html) in Safari, then Share, then Add to Home Screen.
 
 ## Screenshots
 

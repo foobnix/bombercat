@@ -43,9 +43,9 @@ Mice and rats have stolen Malvina, the bride of Oscar the cat. He takes his old 
 | Action | Mouse | Keyboard | Gamepad |
 |---|---|---|---|
 | Steer | Plane flies to the pointer | Arrows or WASD | Left stick, D-pad |
-| Bomb | Left button | Space | A |
-| Machine gun | Right button | Z or J | X, RT |
-| Rocket | Middle button | X | B, RB |
+| Bomb | Left button | Space or E | A |
+| Machine gun | Right button | Z, Q or J | X, RT |
+| Rocket | Middle button | X or R | B, RB |
 | Pause | | P or Esc | Start |
 
 On a touch screen, drag the left side to steer and use the on-screen buttons. Tap the head of Oscar or Lucky to stop the game and open the settings: start again, go to the garage, sound, circles for fingers, the line of the level at the top (where you are, the targets and the finish), and the address for support.

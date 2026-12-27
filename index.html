@@ -72,8 +72,8 @@ footer{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 22px;font-size:14px;borde
 #poster p{margin:0;max-width:34em;text-align:center;color:var(--ink);background:#fff3dce8;border-radius:12px;padding:8px 16px;font-size:17px;line-height:1.35}
 #poster .main{min-height:64px;padding:0 40px;font-size:24px;border-radius:16px}
 #poster div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-#poster div button{min-height:50px;padding:0 24px;border-radius:13px;background:var(--paper);font-family:"Russo One",Rubik,sans-serif;font-size:17px}
-#poster div button:hover{background:#fff}
+#poster div :is(button,a){display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;min-height:50px;padding:0 24px;border-radius:13px;background:var(--paper);font-family:"Russo One",Rubik,sans-serif;font-size:17px}
+#poster div :is(button,a):hover{background:#fff}
 #site-lang{margin-left:auto;flex:none;min-width:48px;min-height:44px;border-radius:10px;border:1px solid #6b5262;color:var(--paper);font-size:16px}
 #top-play{margin-left:-14px;flex:none;min-height:44px}
 a.main{display:inline-flex;align-items:center;justify-content:center;gap:.3em;text-decoration:none}
@@ -135,12 +135,11 @@ header{flex-wrap:wrap;padding:8px 0 6px}h1{padding-left:16px;font-size:20px;flex
 </head>
 <body data-tab="intro">
 <header><h1>Super Bomber Cat <small>2.5.0</small></h1><nav id="tabs" aria-label="Розділи"></nav><button type="button" id="site-lang"></button><button type="button" class="main" id="top-play">Грати</button></header>
-<main id="stage"><div id="frame"><canvas id="view" aria-label="3D-перегляд"></canvas><div id="title"><b>Супер Кіт Бомбардувальник</b><em>Врятуй Кицьку</em></div><div id="sub" aria-live="off"></div><div id="poster"><p>Миші вкрали кицьку Мальвіну. Сідай за штурвал і поверни її!</p><button type="button" class="main" id="go-web">Грати в браузері</button><div><button type="button" id="go-android">Android</button><button type="button" id="go-ios">iPhone та iPad</button></div></div></div><p id="wait">Готуємо моделі…</p><div id="way" hidden><button type="button" class="main" id="run">Промотати</button><div id="scale"><div id="marks" aria-hidden="true"></div><input type="range" id="road" step="1" aria-label="Місце на рівні"></div></div></main>
+<main id="stage"><div id="frame"><canvas id="view" aria-label="3D-перегляд"></canvas><div id="title"><b>Супер Кіт Бомбардувальник</b><em>Врятуй Кицьку</em></div><div id="sub" aria-live="off"></div><div id="poster"><p>Миші вкрали кицьку Мальвіну. Сідай за штурвал і поверни її!</p><button type="button" class="main" id="go-web">Грати в браузері</button><div><a id="go-android" href="https://play.google.com/store/apps/details?id=com.superbombercat" target="_blank" rel="noopener">Google Play</a><button type="button" id="go-ios">iPhone та iPad</button></div></div></div><p id="wait">Готуємо моделі…</p><div id="way" hidden><button type="button" class="main" id="run">Промотати</button><div id="scale"><div id="marks" aria-hidden="true"></div><input type="range" id="road" step="1" aria-label="Місце на рівні"></div></div></main>
 <section id="cards" hidden></section>
 <aside id="info" hidden></aside>
 <div id="strip" hidden></div>
 <div id="film"><button type="button" id="play" class="main">Дивитися вступ</button><input type="range" id="seek" min="0" max="20" step="0.01" value="0" aria-label="Час відео"><button type="button" id="mute">Звук увімкнено</button><button type="button" id="lang">Субтитри: українські</button><footer><a href="terms.html">Умови</a><a href="privacy.html">Приватність</a><span>Support: <a href="mailto:librera.reader@gmail.com">librera.reader@gmail.com</a></span></footer></div>
-<dialog id="android" aria-labelledby="android-t"><h2 id="android-t">Гра для Android</h2><p id="apk-ok"><a class="main" id="apk" href="super-bomber-cat.apk?v=d0b6eec377" download>Завантажити гру, <span>25</span> МБ</a></p><p id="apk-no" hidden>На цій сторінці файл гри недоступний. Він лежить поруч із сайтом: super-bomber-cat.apk.</p><ol><li>Завантаж файл на телефон і відкрий його.</li><li>Якщо телефон запитає, дозволь встановлення з цього джерела.</li><li>Натисни «Встановити».</li></ol><p class="hint">Потрібен Android 8 або новіший. Це пробна версія, у Google Play її ще немає.</p><button type="button" class="close">Закрити</button></dialog>
 <dialog id="ios" aria-labelledby="ios-t"><h2 id="ios-t">Гра для iPhone та iPad</h2><p id="ios-why" hidden>Браузер на цьому пристрої не показує сторінки на весь екран. Але гра з іконки відкривається саме так.</p><p>В App Store гри ще немає, але її можна поставити на екран «Початок». Вона відкривається на весь екран, як звичайний застосунок.</p><ol><li>Відкрий сторінку гри в Safari.</li><li>Натисни «Поділитися», а потім «На екран “Початок”».</li><li>Запускай гру з нової іконки.</li></ol><p><a class="main" href="play.html?v=221c382fd3#uk" target="_blank" rel="noopener">Відкрити сторінку гри</a></p><button type="button" class="close">Закрити</button></dialog>
 <div id="probe" aria-hidden="true"></div>
 <div id="game" hidden><div id="bar"><button type="button" id="leave">На сайт</button><button type="button" id="full">На весь екран</button></div></div>
@@ -874,10 +873,7 @@ const EN = {
   'Готуємо моделі…': 'Preparing the models…', 'Дивитися вступ': 'Watch the intro', 'Пауза': 'Pause',
   'Звук увімкнено': 'Sound is on', 'Звук вимкнено': 'Sound is off', 'Субтитри: українські': 'Subtitles: Ukrainian', 'Субтитри: англійські': 'Subtitles: English',
   'Умови': 'Terms', 'Приватність': 'Privacy', 'На сайт': 'Back to the site', 'На весь екран': 'Full screen', 'Гра Супер Кіт Бомбардувальник': 'The game Super Bomber Cat', 'Супер Кіт Бомбардувальник': 'Super Bomber Cat', 'Врятуй Кицьку': 'Save the Kitty',
-  'Гра для Android': 'The game for Android', 'Завантажити гру,': 'Download the game,', 'МБ': 'MB',
-  'На цій сторінці файл гри недоступний. Він лежить поруч із сайтом: super-bomber-cat.apk.': 'The game file is not available on this page. It is next to the website: super-bomber-cat.apk.',
-  'Завантаж файл на телефон і відкрий його.': 'Download the file to your phone and open it.', 'Якщо телефон запитає, дозволь встановлення з цього джерела.': 'If the phone asks, allow installing from this source.', 'Натисни «Встановити».': 'Tap Install.',
-  'Потрібен Android 8 або новіший. Це пробна версія, у Google Play її ще немає.': 'Needs Android 8 or newer. This is a test version, it is not on Google Play yet.', 'Закрити': 'Close',
+  'Закрити': 'Close',
   'Гра для iPhone та iPad': 'The game for iPhone and iPad', 'В App Store гри ще немає, але її можна поставити на екран «Початок». Вона відкривається на весь екран, як звичайний застосунок.': 'The game is not on the App Store yet, but you can put it on your Home Screen. It opens on the full screen, like any other app.',
   'Браузер на цьому пристрої не показує сторінки на весь екран. Але гра з іконки відкривається саме так.': 'The browser on this device does not show pages on the full screen. But the game opens that way from its icon.',
   'Відкрий сторінку гри в Safari.': 'Open the game page in Safari.', 'Натисни «Поділитися», а потім «На екран “Початок”».': 'Tap Share, then Add to Home Screen.', 'Запускай гру з нової іконки.': 'Start the game from its new icon.', 'Відкрити сторінку гри': 'Open the game page',
@@ -1001,7 +997,7 @@ const tabs = () => debug ? [TABS[0], ['levels', 'Debug'], ...TABS.slice(1)] : TA
 let lang = keep.get('site') || (navigator.languages.some(l => /^uk\b/i.test(l)) ? 'uk' : 'en')
 film.lang = keep.get('lang') || lang
 const T = s => lang === 'uk' ? s : EN[s] ?? s
-const PAGE = '98f0029308'
+const PAGE = 'ae20e560d2'
 let game = '221c382fd3'
 
 // Asks the server for the newest version. An old page from the browser's memory reloads itself once
@@ -1407,7 +1403,7 @@ async function start() {
   scale.onpointerdown = e => { if (e.button) return; scale.setPointerCapture(e.pointerId); jump(e); e.preventDefault() }
   scale.onpointermove = e => { if (scale.hasPointerCapture(e.pointerId)) jump(e) }
   $('play').onclick = () => { if (film.on) filmStop(); else { filmStart(film.t); stats('intro_play') } }
-  $('apk').addEventListener('click', () => stats('apk_download'))
+  $('go-android').addEventListener('click', () => stats('google_play'))
   // The game opens on this page, in a frame with its own file
   // level: a level of the page for debugging. mission: a mission with the coins and the plane of the player
   openGame = async (level, mission) => {
@@ -1436,12 +1432,6 @@ async function start() {
       await wide.call(box, { navigationUI: 'hide' })
       box.querySelector('iframe')?.focus()
     } catch { if (apple) { $('ios-why').hidden = false; $('ios').showModal() } }
-  }
-  $('go-android').onclick = async () => {
-    $('android').showModal()
-    if (location.protocol === 'file:') return
-    const ok = await fetch('super-bomber-cat.apk', { method: 'HEAD' }).then(r => r.ok, () => false)
-    $('apk-ok').hidden = !ok; $('apk-no').hidden = ok
   }
   $('go-ios').onclick = () => { stats('ios_help'); $('ios-why').hidden = true; $('ios').showModal() }
   for (const d of document.querySelectorAll('dialog')) d.onclick = e => { if (e.target === d || e.target.className === 'close') d.close() }
